@@ -3,9 +3,6 @@ allowBuilds:
   edgedriver: false
   esbuild: true
   geckodriver: false
-minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.8.0'
-  - yanki@3.3.0
 peerDependencyRules:
   allowedVersions:
     # Remove once the installed version declares ESLint 10 support.
