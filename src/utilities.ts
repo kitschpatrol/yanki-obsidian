@@ -125,12 +125,20 @@ export function capitalize(text: string): string {
 	return text.charAt(0).toUpperCase() + text.slice(1)
 }
 
+// Mirrors `NOTE_NAMESPACE_MAX_LENGTH` in the Yanki library, which rejects longer
+// namespaces at sync time but does not export the limit.
+const NAMESPACE_MAX_LENGTH = 60
+
 /**
  * Checks whether a namespace string is valid and already sanitized.
  */
 export function validateNamespace(namespace: string): boolean {
 	const sanitizedNamespace = sanitizeNamespace(namespace)
-	return sanitizedNamespace.length > 0 && namespace === sanitizedNamespace
+	return (
+		sanitizedNamespace.length > 0 &&
+		sanitizedNamespace.length <= NAMESPACE_MAX_LENGTH &&
+		namespace === sanitizedNamespace
+	)
 }
 
 /**
