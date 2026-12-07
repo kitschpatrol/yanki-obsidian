@@ -9,6 +9,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.14.5] - 2026-12-06
+
+### Fixed
+
+- Fix excessive AnkiWeb resyncs by updating the bundled Yanki library to 3.3.2.
+- Reject namespaces longer than 60 characters in advanced settings to prevent saving a value that causes sync to fail.
+
+### Maintenance
+
+- Update the bundled `debounce` and `plur` libraries to versions 4 and 7, respectively ([#90](https://github.com/kitschpatrol/yanki-obsidian/pull/90)).
+- Update the shared tooling configs to 8.15.0 and remove redundant local lint overrides and spelling entries. Refresh the Obsidian API and typings, `type-fest`, and Vitest.
+- Update pnpm to 12.26.0, add `.claude/skills` to its skill directories, and refresh the minimum release age exemptions for chagent, Yanki, and `yanki-connect`.
+- Pin `tinyexec` to 1.4.0 to keep development commands that invoke `.cmd` shims by name working on Windows.
+- Update chagent to 0.10.0 and refresh the GitHub Actions used for CI, dependency updates, repository metadata, and releases.
+
 ## [1.14.4] - 2026-11-18
 
 ### Fixed
@@ -1172,3 +1187,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.14.2]: https://github.com/kitschpatrol/yanki-obsidian/compare/1.14.1...1.14.2
 [1.14.3]: https://github.com/kitschpatrol/yanki-obsidian/compare/1.14.2...1.14.3
 [1.14.4]: https://github.com/kitschpatrol/yanki-obsidian/compare/1.14.3...1.14.4
+[1.14.5]: https://github.com/kitschpatrol/yanki-obsidian/compare/1.14.4...1.14.5
