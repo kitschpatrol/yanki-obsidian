@@ -3,21 +3,11 @@ allowBuilds:
   edgedriver: false
   esbuild: true
   geckodriver: false
-minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.10.0'
-  - yanki-connect@5.3.4
-  - yanki@3.3.2
-# 1.5.0 breaks .cmd shims run by name on Windows. Remove once the fix in 1.5.1
-# passes the release-age check (after 2026-12-07T22:52Z).
-# https://github.com/tinylibs/tinyexec/issues/207
 overrides:
-  tinyexec: 1.4.0
-peerDependencyRules:
-  allowedVersions:
-    # Remove once the installed version declares ESLint 10 support.
-    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
-    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
-    eslint-plugin-jsx-a11y@6>eslint: ^10.0.0
+  # Remove once the installed version declares ESLint 10 support.
+  # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
+  # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
+  eslint-plugin-jsx-a11y@6>eslint:peer: ^10.0.0
 permissions:
   '@kitschpatrol/shared-config':
     skills: true

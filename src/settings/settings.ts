@@ -1,4 +1,4 @@
-import type { App, ButtonComponent } from 'obsidian'
+import type { App } from 'obsidian'
 import {
 	moment,
 	Notice,
@@ -279,7 +279,7 @@ export class YankiPluginSettingTab extends PluginSettingTab {
 					this.folderAddSetting = setting
 					setting
 						.setName('')
-						.addButton((button: ButtonComponent) => {
+						.addButton((button) => {
 							button.setButtonText('Add folder').onClick(async () => {
 								this.plugin.settings.folders.push('')
 								await this.plugin.saveSettings()

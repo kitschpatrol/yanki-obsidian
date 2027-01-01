@@ -19,7 +19,7 @@ export async function ankiRequest<T>(
 		throw new Error(`AnkiConnect HTTP ${String(response.status)} (${action})`)
 	}
 
-	// eslint-disable-next-line ts/no-restricted-types -- AnkiConnect uses null for success.
+	// eslint-disable-next-line unicorn/no-null -- AnkiConnect uses null for success.
 	const result = (await response.json()) as { error: null | string; result: T }
 	if (result.error !== null) {
 		throw new Error(`AnkiConnect ${action}: ${result.error}`)

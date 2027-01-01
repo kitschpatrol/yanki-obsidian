@@ -318,9 +318,9 @@ export default class YankiPlugin extends Plugin {
 	// ── Plugin lifecycle and settings ──────────────────────────────
 
 	// Typed override
-	// eslint-disable-next-line ts/no-restricted-types -- override matches the Plugin base class signature, which uses `null`
+	// eslint-disable-next-line unicorn/no-null -- override matches the Plugin base class signature, which uses `null`
 	override async loadData(): Promise<null | YankiPluginSettings> {
-		// eslint-disable-next-line ts/no-restricted-types -- `null` matches the base class loadData() signature
+		// eslint-disable-next-line unicorn/no-null -- `null` matches the base class loadData() signature
 		const settings = (await super.loadData()) as null | YankiPluginSettings
 
 		if (settings === null) {

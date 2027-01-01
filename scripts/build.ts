@@ -152,7 +152,7 @@ const context = await esbuild.context({
 })
 
 // Debounce mechanism variables
-// eslint-disable-next-line ts/no-restricted-types, unicorn/no-null
+// eslint-disable-next-line unicorn/no-null
 let rebuildTimeout: NodeJS.Timeout | null = null
 let isRebuilding = false
 
