@@ -50,10 +50,10 @@ jobs:
 
       - name: Release Notes
         id: release-notes
-        uses: kitschpatrol/github-action-release-changelog@29ffb12bf4faa6ecf33cf1e5524e4fd4a76fe9b8 # v3.0.1
+        uses: kitschpatrol/github-action-release-changelog@86c92b368476a20e7147e389e176ec3c308c25b3 # v3.0.2
 
       - name: Release
-        uses: kitschpatrol/github-action-release@8e3f2eff8eb694dabe87c452e1a8b8eddd407c47 # v3.0.5
+        uses: kitschpatrol/github-action-release@b54abd018311ed9110f44e3d88bc0b50ce779096 # v3.2.0
         with:
           token: ${{ secrets.PERSONAL_ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
           fail_on_unmatched_files: true

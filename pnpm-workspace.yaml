@@ -3,7 +3,15 @@ allowBuilds:
   edgedriver: false
   esbuild: true
   geckodriver: false
+minimumReleaseAgeExclude:
+  - '@kitschpatrol/chagent@0.11.1'
+  - yanki-connect@5.3.5
+  - yanki@3.3.3
 overrides:
+  # Remove once the installed version declares emnapi 2.0.0-rc.2 support.
+  # https://github.com/napi-rs/napi-rs/pull/3818
+  '@napi-rs/wasm-runtime@1.3.1>@emnapi/core:peer': ^1.7.1 || 2.0.0-rc.2
+  '@napi-rs/wasm-runtime@1.3.1>@emnapi/runtime:peer': ^1.7.1 || 2.0.0-rc.2
   # Remove once the installed version declares ESLint 10 support.
   # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
   # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081

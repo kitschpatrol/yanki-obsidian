@@ -43,7 +43,7 @@
 		"yanki:use-npm": "pnpm remove yanki && pnpm add -D yanki"
 	},
 	"devDependencies": {
-		"@kitschpatrol/chagent": "^0.11.0",
+		"@kitschpatrol/chagent": "^0.11.1",
 		"@kitschpatrol/cspell-config": "^8.16.0",
 		"@kitschpatrol/eslint-config": "^8.16.0",
 		"@kitschpatrol/knip-config": "^8.16.0",
@@ -73,7 +73,7 @@
 		"vitest": "^5.1.2",
 		"wdio-obsidian-service": "3.5.0",
 		"webdriverio": "^10.3.0",
-		"yanki": "^3.3.2"
+		"yanki": "^3.3.3"
 	},
 	"packageManager": "pnpm@12.31.0",
 	"engines": {
