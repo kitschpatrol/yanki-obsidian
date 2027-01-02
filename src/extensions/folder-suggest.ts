@@ -1,6 +1,6 @@
 // Via Daniel Rodríguez Rivero's Modal Form Plugin: https://github.com/danielo515/obsidian-modal-form
 // Via Liam Cain's Periodic Notes Plugin: https://github.com/liamcain/obsidian-periodic-notes
-import type { App, TAbstractFile } from 'obsidian'
+import type { App } from 'obsidian'
 import { AbstractInputSuggest, TFolder } from 'obsidian'
 
 export class FolderSuggest extends AbstractInputSuggest<TFolder> {
@@ -15,7 +15,7 @@ export class FolderSuggest extends AbstractInputSuggest<TFolder> {
 		const abstractFiles = this.app.vault.getAllLoadedFiles()
 		const lowerCaseInputString = inputString.toLowerCase()
 
-		const folders: TFolder[] = abstractFiles.reduce<TFolder[]>((acc, folder: TAbstractFile) => {
+		const folders = abstractFiles.reduce<TFolder[]>((acc, folder) => {
 			if (folder instanceof TFolder && folder.path.toLowerCase().includes(lowerCaseInputString)) {
 				acc.push(folder)
 			}
